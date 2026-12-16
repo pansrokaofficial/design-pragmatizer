@@ -10,12 +10,14 @@ A plugin that gets Claude to design with **your** components, colors and text st
 
 ## ✨ Two ways to use it
 
-| Use it to | Just say |
+**It starts by itself.** No commands to learn, no special prompts. Ask Claude for Figma work the way you always do:
+
+| Use it to | For example |
 |---|---|
 | 🎨 **Vibe design** | "Design an empty state for the Departures screen." |
 | 🔄 **Bring prod to Figma** | "Bring the Trip summary screen from prod to Figma." |
 
-Add a link to your Figma file. That's it.
+Just add a link to your Figma file.
 
 **Reads prod from:** Flutter · React with Tailwind · SwiftUI · Jetpack Compose · a running app · a URL · screenshots
 
@@ -39,7 +41,7 @@ Add a link to your Figma file. That's it.
 /plugin install design-pragmatizer@design-pragmatizer
 ```
 
-**3. Restart Claude Code.**
+**3. Restart Claude Code.** That's it. From now on, the plugin steps in whenever you ask for Figma design work.
 
 ## ⚙️ How it works
 
