@@ -1,0 +1,13 @@
+{
+  "name": "design-pragmatizer",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Plugin that makes Claude Code follow your design system in Figma.",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node scripts/build.mjs && node --test \"test/**/*.test.js\"",
+    "check": "node --test \"test/**/*.test.js\""
+  }
+}

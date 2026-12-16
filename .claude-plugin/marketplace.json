@@ -1,0 +1,13 @@
+{
+  "name": "design-pragmatizer",
+  "description": "Marketplace for the design-pragmatizer plugin",
+  "owner": { "name": "pansrokaofficial" },
+  "plugins": [
+    {
+      "name": "design-pragmatizer",
+      "description": "Makes Claude Code follow your design system in Figma.",
+      "version": "0.2.0",
+      "source": "./"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "design-pragmatizer",
+  "description": "Makes Claude Code follow your design system in Figma. Vibe design, or bring prod to Figma, with your own components, colors and text styles.",
+  "version": "0.2.0",
+  "author": { "name": "pansrokaofficial" },
+  "license": "MIT",
+  "homepage": "https://github.com/pansrokaofficial/design-pragmatizer",
+  "repository": "https://github.com/pansrokaofficial/design-pragmatizer",
+  "keywords": ["figma", "design-system", "design-tokens", "skills"]
+}
